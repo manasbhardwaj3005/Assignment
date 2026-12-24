@@ -3,8 +3,8 @@
 This repository is created as part of my academic assignment to understand GitHub and repository management.
 
 - **Student Name:** Manas Bhardwaj
-- **ERP:** 52859
-- **Roll No.:** 26TEC2CA004
+- **ERP:** 55269
+- **Roll No.:** 26TEC2CA029
 - **Assignment Name:** GitHub Fundamentals and Repository Management
 - **Repository Name:** GitHub-Assignment
 
