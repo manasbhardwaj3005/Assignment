@@ -1,0 +1,3 @@
+Conclusion
+
+GitHub is a useful platform for managing projects and storing files. It helps students and developers learn programming, collaborate with others and understand version control. This assignment helped me understand the basic features and working of GitHub.

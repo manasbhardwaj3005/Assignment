@@ -1,0 +1,13 @@
+GITHUB ASSIGNMENT
+
+1. Introduction to GitHub
+
+GitHub is an online platform used by developers to store, manage and share their code. It is based on Git, which is a version control system. It helps developers work together on projects and track changes in their files.
+
+2. History of GitHub
+
+GitHub was launched in April 2008 by Tom Preston-Werner, Chris Wanstrath, P. J. Hyett and Scott Chacon. It was created to make sharing and managing code easier. In 2018, Microsoft acquired GitHub.
+
+3. Purpose of GitHub
+
+The main purpose of GitHub is to store code, manage projects, track changes and allow multiple developers to collaborate. It makes software development easier and more organized.

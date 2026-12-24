@@ -1,0 +1,17 @@
+ Features of GitHub
+
+1. Repositories: Store project files and code.
+2. Version Control: Track changes made to files.
+3. Collaboration: Allows multiple people to work together.
+4. Issues: Helps track problems and tasks.
+5. Pull Requests: Allows users to suggest and review changes.
+6. README: Provides information about a project.
+
+ Advantages of GitHub
+
+- It is easy to use.
+- It provides online storage for projects.
+- It helps developers work together.
+- It tracks changes in files.
+- It supports open-source projects.
+- It helps maintain project history.
